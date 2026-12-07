@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<vzome:vZome xmlns:vzome="http://xml.vzome.com/vZome/4.0.0/" buildNumber="117" field="golden" version="7.1">
+  <EditHistory editNumber="223" lastStickyEdit="223">
+    <ShowPoint point="-9/7 -2 0 0 34/7 55/7"/>
+    <ShowPoint point="-30/7 -7 0 0 -1/7 -1/7"/>
+    <ShowPoint point="5/7 1 0 0 13/7 20/7"/>
+    <ShowPoint point="-9/7 -2 -3 -5 -22/7 -36/7"/>
+    <ShowPoint point="-9/7 -2 3 5 -22/7 -36/7"/>
+    <ShowPoint point="26/7 6 -5 -8 -1/7 -1/7"/>
+    <ShowPoint point="26/7 6 5 8 -1/7 -1/7"/>
+    <JoinPointPair end="-30/7 -7 0 0 -1/7 -1/7" start="-9/7 -2 0 0 34/7 55/7"/>
+    <JoinPointPair end="5/7 1 0 0 13/7 20/7" start="-9/7 -2 0 0 34/7 55/7"/>
+    <JoinPointPair end="-9/7 -2 -3 -5 -22/7 -36/7" start="-9/7 -2 0 0 34/7 55/7"/>
+    <JoinPointPair end="-9/7 -2 3 5 -22/7 -36/7" start="-9/7 -2 0 0 34/7 55/7"/>
+    <JoinPointPair end="26/7 6 -5 -8 -1/7 -1/7" start="-9/7 -2 0 0 34/7 55/7"/>
+    <JoinPointPair end="26/7 6 5 8 -1/7 -1/7" start="-9/7 -2 0 0 34/7 55/7"/>
+    <JoinPointPair end="5/7 1 0 0 13/7 20/7" start="-30/7 -7 0 0 -1/7 -1/7"/>
+    <JoinPointPair end="-9/7 -2 -3 -5 -22/7 -36/7" start="-30/7 -7 0 0 -1/7 -1/7"/>
+    <JoinPointPair end="-9/7 -2 3 5 -22/7 -36/7" start="-30/7 -7 0 0 -1/7 -1/7"/>
+    <JoinPointPair end="26/7 6 -5 -8 -1/7 -1/7" start="-30/7 -7 0 0 -1/7 -1/7"/>
+    <JoinPointPair end="26/7 6 5 8 -1/7 -1/7" start="-30/7 -7 0 0 -1/7 -1/7"/>
+    <JoinPointPair end="-9/7 -2 -3 -5 -22/7 -36/7" start="5/7 1 0 0 13/7 20/7"/>
+    <JoinPointPair end="-9/7 -2 3 5 -22/7 -36/7" start="5/7 1 0 0 13/7 20/7"/>
+    <JoinPointPair end="26/7 6 -5 -8 -1/7 -1/7" start="5/7 1 0 0 13/7 20/7"/>
+    <JoinPointPair end="26/7 6 5 8 -1/7 -1/7" start="5/7 1 0 0 13/7 20/7"/>
+    <JoinPointPair end="-9/7 -2 3 5 -22/7 -36/7" start="-9/7 -2 -3 -5 -22/7 -36/7"/>
+    <JoinPointPair end="26/7 6 -5 -8 -1/7 -1/7" start="-9/7 -2 -3 -5 -22/7 -36/7"/>
+    <JoinPointPair end="26/7 6 5 8 -1/7 -1/7" start="-9/7 -2 -3 -5 -22/7 -36/7"/>
+    <JoinPointPair end="26/7 6 -5 -8 -1/7 -1/7" start="-9/7 -2 3 5 -22/7 -36/7"/>
+    <JoinPointPair end="26/7 6 5 8 -1/7 -1/7" start="-9/7 -2 3 5 -22/7 -36/7"/>
+    <JoinPointPair end="26/7 6 5 8 -1/7 -1/7" start="26/7 6 -5 -8 -1/7 -1/7"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="-9/7 -2 3 5 -22/7 -36/7" startSegment="-30/7 -7 0 0 -1/7 -1/7"/>
+    <SelectManifestation endSegment="26/7 6 5 8 -1/7 -1/7" startSegment="-30/7 -7 0 0 -1/7 -1/7"/>
+    <SelectManifestation endSegment="-30/7 -7 0 0 -1/7 -1/7" startSegment="-9/7 -2 0 0 34/7 55/7"/>
+    <SelectManifestation endSegment="26/7 6 -5 -8 -1/7 -1/7" startSegment="-9/7 -2 0 0 34/7 55/7"/>
+    <SelectManifestation endSegment="26/7 6 5 8 -1/7 -1/7" startSegment="-9/7 -2 0 0 34/7 55/7"/>
+    <SelectManifestation endSegment="26/7 6 5 8 -1/7 -1/7" startSegment="26/7 6 -5 -8 -1/7 -1/7"/>
+    <SelectManifestation endSegment="26/7 6 5 8 -1/7 -1/7" startSegment="-9/7 -2 3 5 -22/7 -36/7"/>
+    <SelectManifestation endSegment="26/7 6 -5 -8 -1/7 -1/7" startSegment="-9/7 -2 3 5 -22/7 -36/7"/>
+    <SelectManifestation endSegment="26/7 6 -5 -8 -1/7 -1/7" startSegment="-30/7 -7 0 0 -1/7 -1/7"/>
+    <SelectManifestation endSegment="-9/7 -2 3 5 -22/7 -36/7" startSegment="-9/7 -2 0 0 34/7 55/7"/>
+    <AdjustSelectionByClass balls="SELECT" originLast="true" panels="IGNORE" struts="IGNORE"/>
+    <InvertSelection/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="-9/7 -2 -3 -5 -22/7 -36/7"/>
+    <SelectManifestation point="5/7 1 0 0 13/7 20/7"/>
+    <EndBlock/>
+    <Delete/>
+    <SelectAll originLast="true"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="scaling.builtin/scale up"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="scaling.builtin/scale down"/>
+    <ApplyTool copyColors="true" deleteInputs="true" name="scaling.builtin/scale down"/>
+    <DeselectAll/>
+    <ApplyTool copyColors="true" name="bookmark.builtin/ball at origin" selectInputs="true"/>
+    <StrutCreation anchor="0 0 0 0 0 0" dir="red" index="1" len="1 2"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="0 0 2 3 1 2" startSegment="0 0 0 0 0 0"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <ProjectionTool name="tool-0"/>
+    <BeginBlock/>
+    <SelectAll originLast="true"/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="0 0 2 3 1 2" startSegment="0 0 0 0 0 0"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <SelectManifestation endSegment="0 0 2 3 1 2" startSegment="0 0 0 0 0 0"/>
+    <SelectManifestation endSegment="0 0 2 3 1 2" startSegment="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <StrutCreation anchor="-19/7 -30/7 0 0 0 -1/7" dir="red" index="1" len="1 2"/>
+    <StrutCreation anchor="-19/7 -30/7 2 3 1 13/7" dir="red" index="1" len="1 2"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="-19/7 -30/7 4 6 2 27/7" startSegment="-19/7 -30/7 2 3 1 13/7"/>
+    <SelectManifestation point="-19/7 -30/7 4 6 2 27/7"/>
+    <EndBlock/>
+    <ProjectionTool name="tool-1"/>
+    <BeginBlock/>
+    <SelectManifestation point="0 0 2 3 1 2"/>
+    <SelectManifestation endSegment="0 0 2 3 1 2" startSegment="0 0 0 0 0 0"/>
+    <SelectManifestation endSegment="-19/7 -30/7 2 3 1 13/7" startSegment="-19/7 -30/7 0 0 0 -1/7"/>
+    <SelectManifestation point="-19/7 -30/7 2 3 1 13/7"/>
+    <SelectManifestation point="-19/7 -30/7 4 6 2 27/7"/>
+    <SelectManifestation point="-19/7 -30/7 4 6 2 27/7"/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <EndBlock/>
+    <Hide>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Hide>
+    <SelectAll originLast="true"/>
+    <ApplyTool copyColors="true" name="tool-1"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="-5/7 -9/7 27/5 41/5 -1/5 9/35" startSegment="-19/7 -30/7 4 6 2 27/7"/>
+    <SelectManifestation endSegment="16/7 26/7 24/5 37/5 3/5 58/35" startSegment="-5/7 -9/7 27/5 41/5 -1/5 9/35"/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="-5/7 -9/7 27/5 41/5 -1/5 9/35" startSegment="-19/7 -30/7 4 6 2 27/7"/>
+    <SelectManifestation point="16/7 26/7 16/5 23/5 17/5 212/35"/>
+    <EndBlock/>
+    <JoinPoints closedLoop="false"/>
+    <SelectManifestation endSegment="-5/7 -9/7 27/5 41/5 -1/5 9/35" startSegment="-19/7 -30/7 4 6 2 27/7"/>
+    <Midpoint>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Midpoint>
+    <SelectManifestation point="16/7 26/7 16/5 23/5 17/5 212/35"/>
+    <JoinPoints closedLoop="false"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="16/7 26/7 24/5 37/5 3/5 58/35"/>
+    <SelectManifestation point="16/7 26/7 24/5 37/5 3/5 58/35"/>
+    <SelectManifestation endSegment="-19/7 -30/7 4 6 2 27/7" startSegment="-5/7 -9/7 13/5 19/5 21/5 261/35"/>
+    <EndBlock/>
+    <Midpoint>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Midpoint>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="16/7 26/7 24/5 37/5 3/5 58/35"/>
+    <SelectManifestation point="-12/7 -39/14 33/10 49/10 31/10 198/35"/>
+    <EndBlock/>
+    <JoinPoints closedLoop="false"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-5/7 -9/7 13/5 19/5 21/5 261/35"/>
+    <DeselectAll/>
+    <SelectManifestation endSegment="16/7 26/7 24/5 37/5 3/5 58/35" startSegment="-5/7 -9/7 27/5 41/5 -1/5 9/35"/>
+    <EndBlock/>
+    <Midpoint>
+      <Boolean attrName="org.vorthmann.zome.editor.Command.LOADING_FROM_FILE" value="true"/>
+    </Midpoint>
+    <SelectManifestation point="-5/7 -9/7 13/5 19/5 21/5 261/35"/>
+    <JoinPoints closedLoop="false"/>
+    <SelectManifestation endSegment="16/7 26/7 16/5 23/5 17/5 212/35" startSegment="-12/7 -39/14 47/10 71/10 9/10 72/35"/>
+    <StrutIntersection/>
+    <DeselectAll/>
+    <StrutCreation anchor="3/35 4/35 4 6 2 27/7" dir="red" index="16" len="1 2"/>
+    <BeginBlock/>
+    <SelectManifestation endSegment="16/7 26/7 16/5 23/5 17/5 212/35" startSegment="-12/7 -39/14 47/10 71/10 9/10 72/35"/>
+    <SelectManifestation endSegment="-12/7 -39/14 33/10 49/10 31/10 198/35" startSegment="16/7 26/7 24/5 37/5 3/5 58/35"/>
+    <SelectManifestation endSegment="-5/7 -9/7 13/5 19/5 21/5 261/35" startSegment="11/14 17/14 51/10 39/5 1/5 67/70"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="3/35 4/35 4 6 2 27/7"/>
+    <SelectManifestation point="11/14 17/14 51/10 39/5 1/5 67/70"/>
+    <DeselectAll/>
+    <SelectManifestation point="11/14 17/14 51/10 39/5 1/5 67/70"/>
+    <SelectManifestation point="-12/7 -39/14 47/10 71/10 9/10 72/35"/>
+    <SelectManifestation point="-12/7 -39/14 33/10 49/10 31/10 198/35"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="3/35 4/35 4 6 2 27/7"/>
+    <SelectManifestation point="-5/7 -9/7 27/5 41/5 -1/5 9/35"/>
+    <EndBlock/>
+    <JoinPoints closedLoop="false"/>
+    <BeginBlock/>
+    <SelectManifestation point="3/35 4/35 4 6 2 27/7"/>
+    <SelectManifestation point="-19/7 -30/7 4 6 2 27/7"/>
+    <EndBlock/>
+    <JoinPoints closedLoop="false"/>
+    <BeginBlock/>
+    <SelectManifestation point="3/35 4/35 4 6 2 27/7"/>
+    <SelectManifestation point="-5/7 -9/7 13/5 19/5 21/5 261/35"/>
+    <EndBlock/>
+    <JoinPoints closedLoop="false"/>
+    <BeginBlock/>
+    <SelectManifestation point="16/7 26/7 16/5 23/5 17/5 212/35"/>
+    <SelectManifestation point="3/35 4/35 4 6 2 27/7"/>
+    <EndBlock/>
+    <JoinPoints closedLoop="false"/>
+    <BeginBlock/>
+    <SelectManifestation point="3/35 4/35 4 6 2 27/7"/>
+    <SelectManifestation point="16/7 26/7 24/5 37/5 3/5 58/35"/>
+    <EndBlock/>
+    <JoinPoints closedLoop="false"/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectAll originLast="true"/>
+    <EndBlock/>
+    <MapToColor colorMapper="SystemColorMap" symmetry="icosahedral"/>
+    <BeginBlock/>
+    <SelectManifestation point="16/7 26/7 -3 -5 0 -1/7"/>
+    <SelectManifestation endSegment="16/7 26/7 -3 -5 0 -1/7" startSegment="-5/7 -9/7 2 3 -2 -22/7"/>
+    <SelectManifestation endSegment="16/7 26/7 3 5 0 -1/7" startSegment="16/7 26/7 -3 -5 0 -1/7"/>
+    <SelectManifestation point="16/7 26/7 3 5 0 -1/7"/>
+    <SelectManifestation endSegment="16/7 26/7 3 5 0 -1/7" startSegment="-5/7 -9/7 0 0 3 34/7"/>
+    <SelectManifestation endSegment="16/7 26/7 -3 -5 0 -1/7" startSegment="-5/7 -9/7 0 0 3 34/7"/>
+    <SelectManifestation point="-5/7 -9/7 0 0 3 34/7"/>
+    <SelectManifestation endSegment="-5/7 -9/7 2 3 -2 -22/7" startSegment="-5/7 -9/7 0 0 3 34/7"/>
+    <SelectManifestation point="-5/7 -9/7 2 3 -2 -22/7"/>
+    <SelectManifestation endSegment="16/7 26/7 3 5 0 -1/7" startSegment="-5/7 -9/7 2 3 -2 -22/7"/>
+    <InvertSelection/>
+    <EndBlock/>
+    <Hide/>
+    <Snapshot id="0"/>
+    <ShowHidden/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="16/7 26/7 -3 -5 0 -1/7"/>
+    <SelectManifestation endSegment="16/7 26/7 -3 -5 0 -1/7" startSegment="-19/7 -30/7 0 0 0 -1/7"/>
+    <SelectManifestation point="-19/7 -30/7 0 0 0 -1/7"/>
+    <SelectManifestation endSegment="-19/7 -30/7 0 0 0 -1/7" startSegment="-5/7 -9/7 0 0 3 34/7"/>
+    <SelectManifestation point="-5/7 -9/7 0 0 3 34/7"/>
+    <SelectManifestation endSegment="16/7 26/7 -3 -5 0 -1/7" startSegment="-5/7 -9/7 0 0 3 34/7"/>
+    <SelectManifestation endSegment="16/7 26/7 3 5 0 -1/7" startSegment="-19/7 -30/7 0 0 0 -1/7"/>
+    <SelectManifestation point="16/7 26/7 3 5 0 -1/7"/>
+    <SelectManifestation endSegment="16/7 26/7 3 5 0 -1/7" startSegment="-5/7 -9/7 0 0 3 34/7"/>
+    <SelectManifestation endSegment="16/7 26/7 3 5 0 -1/7" startSegment="16/7 26/7 -3 -5 0 -1/7"/>
+    <InvertSelection/>
+    <EndBlock/>
+    <Hide/>
+    <Snapshot id="1"/>
+    <ShowHidden/>
+    <BeginBlock/>
+    <DeselectAll/>
+    <SelectManifestation point="-19/7 -30/7 2 3 1 13/7"/>
+    <SelectManifestation endSegment="-19/7 -30/7 4 6 2 27/7" startSegment="-19/7 -30/7 2 3 1 13/7"/>
+    <SelectManifestation endSegment="-19/7 -30/7 2 3 1 13/7" startSegment="-19/7 -30/7 0 0 0 -1/7"/>
+    <EndBlock/>
+    <Delete/>
+    <BeginBlock/>
+    <SelectManifestation point="0 0 0 0 0 0"/>
+    <SelectManifestation endSegment="0 0 2 3 1 2" startSegment="0 0 0 0 0 0"/>
+    <SelectManifestation point="0 0 2 3 1 2"/>
+    <DeselectAll/>
+    <EndBlock/>
+    <Snapshot id="2"/>
+  </EditHistory>
+  <notes>
+    <page snapshot="0" title="Tetrahedron 36">
+      <ViewModel distance="104.46785736083984" far="261.16949462890625" near="39.175437927246094" parallel="true" stereoAngle="0.0" width="65.29237365722656">
+        <LookAtPoint x="-1.0947309732437134" y="0.0" z="3.0530459880828857"/>
+        <UpDirection x="0.29148244857788086" y="-0.47183099389076233" z="-0.8321141004562378"/>
+        <LookDirection x="0.5938220024108887" y="0.7712311148643494" z="-0.22929811477661133"/>
+      </ViewModel>
+      <content xml:space="preserve"/>
+    </page>
+    <page snapshot="1" title="Tetrahedron 41 chiral">
+      <ViewModel distance="104.46785736083984" far="261.16949462890625" near="39.175437927246094" parallel="true" stereoAngle="0.0" width="65.29237365722656">
+        <LookAtPoint x="-1.0947309732437134" y="0.0" z="3.0530459880828857"/>
+        <UpDirection x="0.29148244857788086" y="-0.47183099389076233" z="-0.8321141004562378"/>
+        <LookDirection x="0.5938220024108887" y="0.7712311148643494" z="-0.22929811477661133"/>
+      </ViewModel>
+      <content xml:space="preserve"/>
+    </page>
+    <page snapshot="2" title="Tetrahedrons with axis and projection">
+      <ViewModel distance="104.46785736083984" far="261.16949462890625" near="39.175437927246094" parallel="true" stereoAngle="0.0" width="65.29237365722656">
+        <LookAtPoint x="-1.0947309732437134" y="0.0" z="3.0530459880828857"/>
+        <UpDirection x="0.29148244857788086" y="-0.47183099389076233" z="-0.8321141004562378"/>
+        <LookDirection x="0.5938220024108887" y="0.7712311148643494" z="-0.22929811477661133"/>
+      </ViewModel>
+      <content xml:space="preserve"/>
+    </page>
+  </notes>
+  <sceneModel ambientLight="41,41,41" background="175,200,220">
+    <directionalLight color="235,235,228" x="1.0" y="-1.0" z="-1.0"/>
+    <directionalLight color="228,228,235" x="-1.0" y="0.0" z="0.0"/>
+    <directionalLight color="30,30,30" x="0.0" y="0.0" z="-1.0"/>
+  </sceneModel>
+  <Viewing>
+    <ViewModel distance="104.46785736083984" far="261.16949462890625" near="39.175437927246094" parallel="true" stereoAngle="0.0" width="65.29237365722656">
+      <LookAtPoint x="-1.0947309732437134" y="0.0" z="3.0530459880828857"/>
+      <UpDirection x="0.29148244857788086" y="-0.47183099389076233" z="-0.8321141004562378"/>
+      <LookDirection x="0.5938220024108887" y="0.7712311148643494" z="-0.22929811477661133"/>
+    </ViewModel>
+  </Viewing>
+  <SymmetrySystem name="icosahedral" renderingStyle="lifelike">
+    <Direction color="0,142,194" name="blue" orbit="[[0,0,1],[0,0,1]]"/>
+    <Direction color="0,153,63" name="green" orbit="[[2,-1,1],[5,-3,1]]"/>
+    <Direction color="255,255,255" name="sand" orbit="[[-8,5,1],[5,-3,1]]"/>
+    <Direction color="255,255,255" name="1" orbit="[[68,-41,155],[-41,27,155]]" prototype="2/7 -3/7 -1/5 -11/35 11/35 18/35"/>
+    <Direction color="255,255,255" name="spruce" orbit="[[-5,4,11],[-5,4,11]]"/>
+    <Direction color="255,255,255" name="0" orbit="[[-42,29,295],[29,-13,295]]" prototype="-2/7 -4/7 -2/5 18/35 -18/35 -4/35"/>
+    <Direction color="217,18,24" name="red" orbit="[[-1,1,1],[0,0,1]]"/>
+    <Direction color="255,255,255" name="coral" orbit="[[-3,2,2],[-1,1,2]]"/>
+    <Direction color="255,255,255" name="black" orbit="[[-2,3,11],[-7,5,11]]"/>
+    <Direction color="255,255,255" name="maroon" orbit="[[5,-3,1],[0,0,1]]"/>
+    <Direction color="255,179,26" name="yellow" orbit="[[0,0,1],[2,-1,1]]"/>
+    <Direction color="255,255,255" name="sulfur" orbit="[[-1,1,3],[0,0,1]]"/>
+    <Direction color="255,255,255" name="rose" orbit="[[0,0,1],[-4,3,5]]"/>
+    <Direction color="255,255,255" name="turquoise" orbit="[[2,-1,2],[-3,2,2]]"/>
+    <Direction color="255,255,255" name="apple" orbit="[[2,-1,3],[-1,1,3]]"/>
+    <Direction color="255,255,255" name="cinnamon" orbit="[[5,-3,2],[2,-1,2]]"/>
+    <Direction color="255,255,255" name="purple" orbit="[[2,-1,1],[0,0,1]]"/>
+    <Direction color="255,255,255" name="orange" orbit="[[-4,3,5],[3,-1,5]]"/>
+    <Direction color="255,255,255" name="navy" orbit="[[-1,1,2],[2,-1,2]]"/>
+    <Direction color="255,255,255" name="brown" orbit="[[2,-1,3],[5,-3,3]]"/>
+    <Direction color="255,255,255" name="lavender" orbit="[[-3,2,1],[-3,2,1]]"/>
+    <Direction color="255,255,255" name="olive" orbit="[[3,-1,5],[0,0,1]]"/>
+  </SymmetrySystem>
+  <OtherSymmetries>
+    <SymmetrySystem name="octahedral" renderingStyle="trapezoids">
+      <Direction color="0,142,194" name="blue" orbit="[[0,0,1],[0,0,1]]"/>
+      <Direction color="175,135,255" name="lavender" orbit="[[1,2,1],[-1,0,1]]"/>
+      <Direction color="0,179,161" name="turquoise" orbit="[[-1,2,1],[1,-2,1]]"/>
+      <Direction color="50,50,50" name="black" orbit="[[0,1,1],[1,-1,1]]"/>
+      <Direction color="0,153,63" name="green" orbit="[[0,0,1],[-1,0,1]]"/>
+      <Direction color="100,113,0" name="olive" orbit="[[1,0,1],[3,-2,1]]"/>
+      <Direction color="117,0,50" name="maroon" orbit="[[-1,2,1],[1,0,1]]"/>
+      <Direction color="107,53,26" name="brown" orbit="[[1,0,1],[-2,0,1]]"/>
+      <Direction color="255,179,26" name="yellow" orbit="[[1,0,1],[-1,0,1]]"/>
+      <Direction color="217,18,24" name="red" orbit="[[-1,1,1],[0,0,1]]"/>
+      <Direction color="125,54,211" name="purple" orbit="[[0,0,1],[2,-1,1]]"/>
+    </SymmetrySystem>
+  </OtherSymmetries>
+  <Tools>
+    <Tool copyColors="false" deleteInputs="false" hidden="true" id="tool-0" label="projection 0" selectInputs="false"/>
+    <Tool copyColors="true" deleteInputs="false" id="tool-1" label="projection 1" selectInputs="false"/>
+  </Tools>
+</vzome:vZome>
